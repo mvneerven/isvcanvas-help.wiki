@@ -1,0 +1,1 @@
+Allowing end-users to take a trial subscription of your app is a great way to get to a higher conversion rate.
