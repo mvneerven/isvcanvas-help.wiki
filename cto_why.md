@@ -2,7 +2,7 @@
 
 A CTO governs software development and has a high level, strategic view on the technology, architecture, infrastructure, software development process, compliance and software governance.
 
-## A Lead Developer is not a HoD or a VP of Engineering
+## Head of Development/VP of Engineering vs CTO
 
 The CTO looks at operation, but is not operationally focused. While Head of Development or VP of Engineering roles are entirely engaged with daily operation, making sure the next deliverable is on time, the CTO is looking at where the company needs to be in a period of 1 to 5 years. 
 
