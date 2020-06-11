@@ -1,3 +1,4 @@
+* [What is Design Thinking and Why Is It So Popular?](https://www.interaction-design.org/literature/article/what-is-design-thinking-and-why-is-it-so-popular)
 * [Faster software release cycles push design thinking into the Agile camp](https://www.zdnet.com/article/how-design-thinking-helps-agile-development-and-vice-versa/)
 * [How design thinking can supercharge DevOps work](https://enterprisersproject.com/article/2019/3/how-design-thinking-can-supercharge-devops-work) 
 * [6 design thinking steps that will rock your agile teams](https://techbeacon.com/app-dev-testing/6-design-thinking-steps-will-rock-your-agile-teams)
