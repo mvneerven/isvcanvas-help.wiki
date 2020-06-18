@@ -1,1 +1,2 @@
+# Popularity of Architecture Types
 However popular a certain Architecture type is at any point, popularity in itself should never be a driving factor. Instead, a real in-depth look at requirements, use cases and expected scale and growth must be at the root of decision making here.
